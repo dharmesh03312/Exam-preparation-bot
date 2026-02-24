@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+db.sqlite3
+
+# Virtual environment
+.venv/
+venv/
+
+# Django
+media/
+
+# React / Node
+node_modules/
+dist/
+build/
+
+# ML / HuggingFace
+.cache/
+huggingface/
+*.bin
+*.safetensors
+
+# OS
+.DS_Store
+Thumbs.db

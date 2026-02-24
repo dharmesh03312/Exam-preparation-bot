@@ -1,0 +1,45 @@
+{
+  "name": "exam-bot-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "proxy": "node server.js"
+  },
+  "dependencies": {
+    "@react-pdf-viewer/core": "3.12.0",
+    "axios": "1.7.7",
+    "express": "4.19.2",
+    "framer-motion": "11.2.6",
+    "http-proxy-middleware": "3.0.0",
+    "lucide-react": "^0.540.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-dropzone": "14.3.5",
+    "react-icons": "5.2.1",
+    "react-pdf": "7.7.1",
+    "react-router-dom": "6.26.1",
+    "react-scripts": "5.0.1",
+    "react-toastify": "10.0.5"
+  },
+  "devDependencies": {
+    "autoprefixer": "10.4.20",
+    "postcss": "8.4.47",
+    "tailwindcss": "3.4.10"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
